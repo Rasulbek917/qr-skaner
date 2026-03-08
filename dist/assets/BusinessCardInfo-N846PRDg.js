@@ -1,0 +1,1 @@
+import o from"./InfoLayout-BsgJibEP.js";import{S as n,o as e}from"./vue-vendor-CqOk_1SF.js";import"./_plugin-vue_export-helper-DlAUqK2U.js";import"./vendor-kAIi0lvv.js";const c={__name:"BusinessCardInfo",setup(r){return(t,s)=>(e(),n(o,{title:t.$t("info.businessCardTitle"),content:t.$t("info.businessCardContent")},null,8,["title","content"]))}};export{c as default};

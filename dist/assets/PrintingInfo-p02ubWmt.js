@@ -1,0 +1,1 @@
+import n from"./InfoLayout-BsgJibEP.js";import{S as o,o as e}from"./vue-vendor-CqOk_1SF.js";import"./_plugin-vue_export-helper-DlAUqK2U.js";import"./vendor-kAIi0lvv.js";const l={__name:"PrintingInfo",setup(i){return(t,r)=>(e(),o(n,{title:t.$t("info.printingTitle"),content:t.$t("info.printingContent")},null,8,["title","content"]))}};export{l as default};

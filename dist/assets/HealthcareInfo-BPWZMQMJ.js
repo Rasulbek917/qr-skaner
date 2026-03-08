@@ -1,0 +1,1 @@
+import e from"./InfoLayout-BsgJibEP.js";import{S as o,o as n}from"./vue-vendor-CqOk_1SF.js";import"./_plugin-vue_export-helper-DlAUqK2U.js";import"./vendor-kAIi0lvv.js";const f={__name:"HealthcareInfo",setup(r){return(t,a)=>(n(),o(e,{title:t.$t("info.healthcareTitle"),content:t.$t("info.healthcareContent")},null,8,["title","content"]))}};export{f as default};

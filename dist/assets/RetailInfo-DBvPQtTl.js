@@ -1,0 +1,1 @@
+import o from"./InfoLayout-BsgJibEP.js";import{S as e,o as n}from"./vue-vendor-CqOk_1SF.js";import"./_plugin-vue_export-helper-DlAUqK2U.js";import"./vendor-kAIi0lvv.js";const f={__name:"RetailInfo",setup(r){return(t,i)=>(n(),e(o,{title:t.$t("info.retailTitle"),content:t.$t("info.retailContent")},null,8,["title","content"]))}};export{f as default};

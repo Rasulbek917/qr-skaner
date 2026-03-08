@@ -1,0 +1,1 @@
+import n from"./InfoLayout-BsgJibEP.js";import{S as e,o}from"./vue-vendor-CqOk_1SF.js";import"./_plugin-vue_export-helper-DlAUqK2U.js";import"./vendor-kAIi0lvv.js";const c={__name:"RestaurantMenuInfo",setup(r){return(t,a)=>(o(),e(n,{title:t.$t("info.restaurantMenuTitle"),content:t.$t("info.restaurantMenuContent")},null,8,["title","content"]))}};export{c as default};

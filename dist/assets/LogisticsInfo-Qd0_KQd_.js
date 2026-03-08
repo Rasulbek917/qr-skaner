@@ -1,0 +1,1 @@
+import o from"./InfoLayout-BsgJibEP.js";import{S as n,o as e}from"./vue-vendor-CqOk_1SF.js";import"./_plugin-vue_export-helper-DlAUqK2U.js";import"./vendor-kAIi0lvv.js";const p={__name:"LogisticsInfo",setup(i){return(t,r)=>(e(),n(o,{title:t.$t("info.logisticsTitle"),content:t.$t("info.logisticsContent")},null,8,["title","content"]))}};export{p as default};

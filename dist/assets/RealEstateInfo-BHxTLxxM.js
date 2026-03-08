@@ -1,0 +1,1 @@
+import e from"./InfoLayout-BsgJibEP.js";import{S as o,o as n}from"./vue-vendor-CqOk_1SF.js";import"./_plugin-vue_export-helper-DlAUqK2U.js";import"./vendor-kAIi0lvv.js";const c={__name:"RealEstateInfo",setup(a){return(t,r)=>(n(),o(e,{title:t.$t("info.realEstateTitle"),content:t.$t("info.realEstateContent")},null,8,["title","content"]))}};export{c as default};

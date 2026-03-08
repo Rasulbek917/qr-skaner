@@ -1,0 +1,1 @@
+import o from"./InfoLayout-BsgJibEP.js";import{S as n,o as e}from"./vue-vendor-CqOk_1SF.js";import"./_plugin-vue_export-helper-DlAUqK2U.js";import"./vendor-kAIi0lvv.js";const a={__name:"PdfVsUrlInfo",setup(r){return(t,f)=>(e(),n(o,{title:t.$t("info.pdfVsUrlTitle"),content:t.$t("info.pdfVsUrlContent")},null,8,["title","content"]))}};export{a as default};

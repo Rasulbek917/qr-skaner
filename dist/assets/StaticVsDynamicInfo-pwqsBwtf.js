@@ -1,0 +1,1 @@
+import o from"./InfoLayout-BsgJibEP.js";import{S as n,o as e}from"./vue-vendor-CqOk_1SF.js";import"./_plugin-vue_export-helper-DlAUqK2U.js";import"./vendor-kAIi0lvv.js";const p={__name:"StaticVsDynamicInfo",setup(i){return(t,a)=>(e(),n(o,{title:t.$t("info.staticVsDynamicTitle"),content:t.$t("info.staticVsDynamicContent")},null,8,["title","content"]))}};export{p as default};

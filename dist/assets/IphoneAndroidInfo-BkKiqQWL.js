@@ -1,0 +1,1 @@
+import t from"./InfoLayout-BsgJibEP.js";import{S as n,o as e}from"./vue-vendor-CqOk_1SF.js";import"./_plugin-vue_export-helper-DlAUqK2U.js";import"./vendor-kAIi0lvv.js";const l={__name:"IphoneAndroidInfo",setup(r){return(o,i)=>(e(),n(t,{title:o.$t("info.iphoneAndroidTitle"),content:o.$t("info.iphoneAndroidContent")},null,8,["title","content"]))}};export{l as default};

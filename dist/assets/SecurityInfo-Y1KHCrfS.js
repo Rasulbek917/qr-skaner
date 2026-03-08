@@ -1,0 +1,1 @@
+import o from"./InfoLayout-BsgJibEP.js";import{S as e,o as n}from"./vue-vendor-CqOk_1SF.js";import"./_plugin-vue_export-helper-DlAUqK2U.js";import"./vendor-kAIi0lvv.js";const u={__name:"SecurityInfo",setup(r){return(t,i)=>(n(),e(o,{title:t.$t("info.securityTitle"),content:t.$t("info.securityContent")},null,8,["title","content"]))}};export{u as default};

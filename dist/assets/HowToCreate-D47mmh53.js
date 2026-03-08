@@ -1,0 +1,1 @@
+import{_ as o}from"./_plugin-vue_export-helper-DlAUqK2U.js";import{c as n,o as t}from"./vue-vendor-CqOk_1SF.js";import"./vendor-kAIi0lvv.js";const r={},c=["innerHTML"];function s(e,a){return t(),n("div",{innerHTML:e.$t("info.howToCreateContent")},null,8,c)}const m=o(r,[["render",s]]);export{m as default};
